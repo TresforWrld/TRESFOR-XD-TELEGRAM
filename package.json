@@ -1,0 +1,10 @@
+{
+  "name": "tresfor-xd-telegram",
+  "version": "1.0.0",
+  "description": "TRESFOR-XD Telegram version — AI, downloaders, games, fun, tools and group moderation. By ANICADE TECH.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "TresforWrld (ANICADE TECH)",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node index.js", "test": "node test/smoke.test.js" }
+}
